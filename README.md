@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&width=600&lines=Software+Engineering+Undergraduate;AI%2FML+Engineering+Enthusiast;Building+Smart+Intelligent+Systems;Learning+Data+Science+%26+Machine+Learning;Always+Improving+Every+Day+🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&width=600&lines=Software+Engineering+Undergraduate;AI%2FML+Engineering+Enthusiast;Building+Smart+Intelligent+Systems;Improving+Every+Day+🚀)](https://git.io/typing-svg)
 # Hi, I'm Crishu 👋
 
 ## 👩‍💻 About Me
